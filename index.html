@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Turnos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Gestión de Turnos Medico</h1>
+
+    <div class="contenedor">
+
+        
+        <div>
+            <div id="panel">
+                <input type="text" id="nombre" placeholder="Ingrese nombre">
+
+                <button id="anotar">Anotar</button>
+
+                <button id="atender">Atender Siguiente</button>
+
+                <button id="reiniciar">Reiniciar Día</button>
+            </div>
+
+            <br>
+
+            <button id="pausa">Pausar Entrada</button>
+        </div>
+
+        
+        <div id="pantalla">
+
+            <div id="visor">
+                <h2>Atendiendo:</h2>
+                <p id="actual">-</p>
+            </div>
+
+            <h3 id="contador">Personas en espera: 0</h3>
+
+            <h3>Lista de espera</h3>
+
+            <ul id="lista"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="js/java.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e96e6e;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* PANEL IZQUIERDO */
+#panel {
+    background: #aa0101;
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#panel input {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+#panel button,
+#pausa {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* PANEL DERECHO */
+#pantalla {
+    background: #aa0101 ;
+    padding: 20px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* VISOR */
+#visor {
+    background: rgb(141, 141, 141);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#actual {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* CONTADOR */
+#contador {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* LISTA */
+ul {
+    background: rgb(141, 141, 141);
+    padding: 20px;
+    list-style: none;
+    border-radius: 10px;
+}
+
+li {
+    background: #5f5f5f;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.pausado {
+    background: gray;
+    pointer-events: none;
+}
